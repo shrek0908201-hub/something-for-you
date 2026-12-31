@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#160d35">
+<title>A Little Something for Your 2027 ✨</title>
+<style>
+:root{--night:#100925;--purple:#25124e;--lav:#d9b8ff;--pink:#ffb7e5;--gold:#ffd98c}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif;color:#fff}
+body{background:radial-gradient(ellipse at 50% 65%,#43206f 0%,#21113f 38%,#100925 78%);overflow-x:hidden}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.7;animation:twinkle 2.8s infinite ease-in-out alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.5)}}
+.glow{position:fixed;width:230px;height:230px;border-radius:50%;filter:blur(55px);opacity:.18;pointer-events:none;z-index:0;background:#b65dff;left:50%;top:48%;transform:translate(-50%,-50%)}
+main{position:relative;z-index:1;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:22px 16px}
+.card{width:min(100%,430px);min-height: min(720px, calc(100svh - 36px));border:1px solid rgba(230,203,255,.22);border-radius:28px;background:linear-gradient(160deg,rgba(35,19,71,.82),rgba(17,10,39,.92));box-shadow:0 20px 70px #05020d99,inset 0 0 35px #b98aff0d;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:34px 25px 25px;text-align:center;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:9px;border:1px solid rgba(255,220,170,.12);border-radius:21px;pointer-events:none}
+.topline{font:10px/1.4 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#d7baff;opacity:.8}
+.content{width:100%;display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:20px 0}
+h1{font-size:clamp(30px,8vw,43px);font-weight:normal;line-height:1.12;margin:0;color:#fff1d6;text-shadow:0 0 22px #d6a9ff66}
+h2{font-size:clamp(25px,7vw,34px);font-weight:normal;line-height:1.2;margin:0;color:#f5ddff}
+p{font-size:17px;line-height:1.75;color:#eadcf9;margin:0;max-width:310px}
+.small{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#d4b5f5}
+.emoji{font-size:74px;filter:drop-shadow(0 0 18px #ffc66d88);animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.lantern{font-size:84px;animation:sway 4s ease-in-out infinite;filter:drop-shadow(0 0 20px #ffb65a88)}
+@keyframes sway{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(4deg) translateY(-8px)}}
+.note{width:100%;padding:25px 19px;border-radius:15px;background:linear-gradient(145deg,#fff0c9,#f8dcae);color:#4a2a52;box-shadow:0 12px 35px #08031377;transform:rotate(-1deg);position:relative}
+.note p{color:#53365a;font-size:17px;line-height:1.65}
+.note .small{color:#895b79;margin-bottom:12px;display:block}
+.promise{border:1px solid #e4c1ff55;border-radius:18px;padding:22px 18px;background:#ffffff0a;width:100%;box-shadow:inset 0 0 25px #c08aff0b}
+.promise p{font-size:16px}
+.spark{font-size:38px;letter-spacing:8px;color:var(--gold);text-shadow:0 0 15px #ffd98c}
+button{border:1px solid #f4d9ff88;border-radius:999px;padding:14px 23px;background:linear-gradient(100deg,#9a62d5,#d16db8);color:white;font: bold 13px Arial,sans-serif;letter-spacing:.6px;box-shadow:0 8px 24px #a24dca44;cursor:pointer;min-width:190px;transition:transform .2s,filter .2s}
+button:active{transform:scale(.97)}
+button:hover{filter:brightness(1.12)}
+.footer{display:flex;align-items:center;justify-content:center;gap:7px;color:#c9b2e8;font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.dot{width:5px;height:5px;border-radius:50%;background:#c99bff;opacity:.35}
+.dot.active{opacity:1;box-shadow:0 0 8px #e4b8ff}
+.screen{display:none;width:100%;height:100%;flex:1;flex-direction:column;align-items:center;justify-content:space-between;animation:appear .7s ease both}
+.screen.active{display:flex}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.final h1{font-size:clamp(34px,9vw,48px)}
+.final .signature{font-style:italic;color:#ffcae9;font-size:20px}
+.tiny{font:12px Arial,sans-serif;color:#cbb4e8;line-height:1.5}
+@media(max-height:650px){.card{min-height:590px;padding:24px 20px 18px}.content{gap:13px}.emoji{font-size:60px}.lantern{font-size:68px}p{font-size:15px}}
+</style>
+</head>
+<body>
+<div id="sky"></div><div class="glow"></div>
+<main>
+<section class="card" aria-live="polite">
+<div class="topline">✦ a little new year surprise ✦</div>
+
+<div class="screen active" id="s0">
+  <div class="content">
+    <div class="small">for someone pretty awesome</div>
+    <div class="lantern">🏮</div>
+    <h1>A Little Something<br>for Your 2027</h1>
+    <p>Before the year gets busy, I wanted to leave you a tiny surprise.</p>
+    <div class="spark">✧ · ✦ · ✧</div>
+  </div>
+  <button onclick="next()">Tap to begin ✨</button>
+</div>
+
+<div class="screen" id="s1">
+  <div class="content">
+    <div class="small">a little note for you</div>
+    <div class="note">
+      <span class="small">dear you,</span>
+      <p>Here's to another year of new beginnings, unexpected laughs, silly conversations and memories worth keeping.</p>
+    </div>
+    <div class="emoji">🌙</div>
+    <p>May 2027 be gentle with you and give you plenty of reasons to smile.</p>
+  </div>
+  <button onclick="next()">There's more…</button>
+</div>
+
+<div class="screen" id="s2">
+  <div class="content">
+    <div class="small">a few wishes</div>
+    <div class="emoji">✨</div>
+    <h2>For your 2027</h2>
+    <p>More confidence when you need it.<br>More laughter on ordinary days.<br>Good people around you.<br>And little wins that turn into big ones.</p>
+    <div class="spark">✦ ✧ ✦</div>
+  </div>
+  <button onclick="next()">One tiny promise…</button>
+</div>
+
+<div class="screen" id="s3">
+  <div class="content">
+    <div class="small">my little promises</div>
+    <div class="emoji">🪄</div>
+    <div class="promise">
+      <h2 style="font-size:27px;margin-bottom:15px">A promise for 2027</h2>
+      <p>I'll cheer for your wins, listen when you need someone, celebrate your silly moments and keep being the friend who occasionally annoys you. 😌</p>
+    </div>
+    <p class="tiny">And I'll try to make at least a few of your days brighter.</p>
+  </div>
+  <button onclick="next()">Keep going 💜</button>
+</div>
+
+<div class="screen" id="s4">
+  <div class="content">
+    <div class="small">one last thing</div>
+    <div class="emoji">🎆</div>
+    <h2>Stay wonderfully you.</h2>
+    <p>Don't let the year take away that smile. The world could use a little more of your kind of chaos.</p>
+    <div class="note" style="transform:rotate(1deg)">
+      <p style="font-style:italic">P.S. I hope I get to be one of the reasons you laugh this year. Just saying. 😉</p>
+    </div>
+  </div>
+  <button onclick="next()">The final surprise ✨</button>
+</div>
+
+<div class="screen final" id="s5">
+  <div class="content">
+    <div class="small">and just like that…</div>
+    <div class="spark">✧ ✦ ✧</div>
+    <h1>Happy New Year<br>2027!</h1>
+    <p>Wishing you a year full of good surprises, beautiful memories and happiness in the little things.</p>
+    <div class="signature">Have the loveliest year. 💜</div>
+    <div class="emoji" style="font-size:58px">🎇</div>
+    <p class="tiny">Here's to a fresh chapter!</p>
+  </div>
+  <button onclick="restart()">Watch it again ↻</button>
+</div>
+
+<div class="footer" id="progress"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+</section>
+</main>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<75;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*3)+'s';s.style.opacity=(.2+Math.random()*.7);s.style.width=s.style.height=(Math.random()*2+1)+'px';sky.appendChild(s)}
+let page=0;
+function show(n){document.querySelectorAll('.screen').forEach((el,i)=>el.classList.toggle('active',i===n));document.querySelectorAll('.dot').forEach((el,i)=>el.classList.toggle('active',i===n));page=n}
+function next(){if(page<5){show(page+1);if(page===5)fireworks()}}
+function restart(){show(0)}
+function fireworks(){for(let i=0;i<24;i++){const f=document.createElement('div');f.textContent=['✦','✧','·','✺'][i%4];f.style.cssText=`position:fixed;z-index:5;left:${Math.random()*100}vw;top:${Math.random()*75}vh;color:${['#ffd98c','#f7b9ec','#d8b5ff'][i%3]};font-size:${12+Math.random()*22}px;pointer-events:none;animation:burst ${1+Math.random()*1.5}s ease-out forwards`;document.body.appendChild(f);setTimeout(()=>f.remove(),2600)}}
+const style=document.createElement('style');style.textContent='@keyframes burst{0%{opacity:0;transform:scale(.2) translateY(15px)}30%{opacity:1}100%{opacity:0;transform:scale(1.5) translateY(-90px)}}';document.head.appendChild(style);
+</script>
+</body>
+</html>
